@@ -52,7 +52,7 @@ Settings were chosen up front, and neither model was tuned on the test emails.
 - This is mass phishing and scams, not targeted (spear) phishing, so it says nothing about targeted attacks.
 - Most legitimate mail is from 2001 to 2008 while the Nazario phishing is newer, so some of the difference the models see may be age, not intent.
 - The public labels contain some mistakes.
-- BERT was trained once per experiment. The Random Forest was repeated with three other random seeds, and its F1 stayed within half a point.
+- BERT was trained once per experiment. The Random Forest was repeated with three other random seeds, and its F1 stayed within one point.
 - Only the subject and body are used, not headers, attachments or where links lead.
 
 ## Run it
