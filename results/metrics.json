@@ -1,0 +1,115 @@
+{
+  "mixed": {
+    "emails": 1382,
+    "phishing": 690,
+    "random_forest": {
+      "accuracy": 0.9797,
+      "precision": 0.9811,
+      "recall": 0.9783,
+      "f1": 0.9797,
+      "roc_auc": 0.9982,
+      "caught": 675,
+      "missed": 15,
+      "false_alarms": 13,
+      "cleared": 679,
+      "recall_by_source": {
+        "nazario": 0.9681,
+        "nigerian": 0.9841
+      }
+    },
+    "bert": {
+      "accuracy": 0.9891,
+      "precision": 0.9898,
+      "recall": 0.9884,
+      "f1": 0.9891,
+      "roc_auc": 0.9993,
+      "caught": 682,
+      "missed": 8,
+      "false_alarms": 7,
+      "cleared": 685,
+      "recall_by_source": {
+        "nazario": 0.992,
+        "nigerian": 0.9863
+      }
+    },
+    "bert_minus_forest": {
+      "f1_gap": 0.0094,
+      "low": 0.0029,
+      "high": 0.0166
+    }
+  },
+  "unseen": {
+    "emails": 1400,
+    "phishing": 700,
+    "random_forest": {
+      "accuracy": 0.9,
+      "precision": 0.973,
+      "recall": 0.8229,
+      "f1": 0.8916,
+      "roc_auc": 0.9865,
+      "caught": 576,
+      "missed": 124,
+      "false_alarms": 16,
+      "cleared": 684,
+      "recall_by_source": {
+        "nazario": 0.8229
+      }
+    },
+    "bert": {
+      "accuracy": 0.9579,
+      "precision": 0.9984,
+      "recall": 0.9171,
+      "f1": 0.9561,
+      "roc_auc": 0.9968,
+      "caught": 642,
+      "missed": 58,
+      "false_alarms": 1,
+      "cleared": 699,
+      "recall_by_source": {
+        "nazario": 0.9171
+      }
+    },
+    "bert_minus_forest": {
+      "f1_gap": 0.0644,
+      "low": 0.0458,
+      "high": 0.0825
+    }
+  },
+  "synthetic": {
+    "emails": 1000,
+    "phishing": 500,
+    "random_forest": {
+      "accuracy": 0.622,
+      "precision": 0.5711,
+      "recall": 0.98,
+      "f1": 0.7216,
+      "roc_auc": 0.8271,
+      "caught": 490,
+      "missed": 10,
+      "false_alarms": 368,
+      "cleared": 132,
+      "recall_by_source": {
+        "synthetic": 0.98
+      }
+    },
+    "bert": {
+      "accuracy": 0.691,
+      "precision": 0.6358,
+      "recall": 0.894,
+      "f1": 0.7431,
+      "roc_auc": 0.8579,
+      "caught": 447,
+      "missed": 53,
+      "false_alarms": 256,
+      "cleared": 244,
+      "recall_by_source": {
+        "synthetic": 0.894
+      }
+    },
+    "bert_minus_forest": {
+      "f1_gap": 0.0215,
+      "low": 0.0029,
+      "high": 0.0394
+    }
+  }
+}

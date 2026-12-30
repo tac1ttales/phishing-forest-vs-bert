@@ -1,0 +1,4 @@
+Dear customer,
+
+Your mailbox is almost full. Click here within 24 hours to verify your account or it will be closed.
+http://mail-verify.example/login
